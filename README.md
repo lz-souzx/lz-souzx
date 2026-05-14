@@ -1,6 +1,6 @@
 # Luiza Souza
 
-Estudante de **Engenharia de Software e Técnico em Informática**, com foco em desenvolvimento e fundamentos de TI.  
+Estudante de **Engenharia de Software e Técnico em Informática para Internet**, com foco em desenvolvimento e fundamentos de TI.  
 Tenho experiência acadêmica em projetos práticos envolvendo **CRUD**, modelagem de sistemas, documentação técnica e análises de infraestrutura. Busco uma oportunidade de estágio para aplicar meus conhecimentos e evoluir profissionalmente.
 
 ---
